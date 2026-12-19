@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.venv/
+artifacts/
+relay-contract-report.json

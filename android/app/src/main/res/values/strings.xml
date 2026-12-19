@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MEAL-HEARTH</string>
+    <string name="title_activity_main">MEAL-HEARTH</string>
+    <string name="package_name">com.mealhearth.app</string>
+    <string name="custom_url_scheme">com.mealhearth.app</string>
+</resources>

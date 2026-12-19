@@ -1,0 +1,5 @@
+import {rational,multiply,compare,divide} from './rational.js';
+export const UNITS={g:{dimension:'mass',factor:rational(1)},kg:{dimension:'mass',factor:rational(1000)},oz:{dimension:'mass',factor:rational(567,20)},lb:{dimension:'mass',factor:rational(2268,5)},ml:{dimension:'volume',factor:rational(1)},l:{dimension:'volume',factor:rational(1000)},tsp:{dimension:'volume',factor:rational(5)},tbsp:{dimension:'volume',factor:rational(15)},cup:{dimension:'volume',factor:rational(240)},'fl oz':{dimension:'volume',factor:rational(30)},'':{dimension:'count',factor:rational(1)}};
+export function toBase(amount,unit){const u=UNITS[unit];return u?{amount:multiply(amount,u.factor),dimension:u.dimension,unit}: {amount,dimension:`raw:${unit}`,unit};}
+export function readable(amount,dimension){if(dimension==='mass'&&compare(amount,rational(1000))>=0)return {amount:divideBy(amount,1000),unit:'kg'};if(dimension==='volume'&&compare(amount,rational(1000))>=0)return {amount:divideBy(amount,1000),unit:'l'};return {amount,unit:dimension==='mass'?'g':dimension==='volume'?'ml':''}}
+function divideBy(amount,n){return divide(amount,rational(n))}

@@ -1,0 +1,2 @@
+import {DB_NAME,DB_VERSION,createSchema} from './schema.js';
+export function openDatabase(){return new Promise((resolve,reject)=>{const request=indexedDB.open(DB_NAME,DB_VERSION);request.onupgradeneeded=event=>{if(event.oldVersion===0)createSchema(request.result,request.transaction);else if(event.oldVersion<1)createSchema(request.result,request.transaction)};request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);request.onblocked=()=>reject(new Error('Database upgrade is blocked by another open tab'))})}

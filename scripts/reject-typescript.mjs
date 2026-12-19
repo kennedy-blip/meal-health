@@ -1,0 +1,4 @@
+import {readdir,readFile} from 'node:fs/promises';import path from 'node:path';
+const root=process.cwd(),forbidden=/\.(?:ts|tsx|mts|cts)$|\.d\.ts$|^tsconfig.*\.json$/i;const hits=[];
+async function walk(dir){for(const ent of await readdir(dir,{withFileTypes:true})){if(['.git','node_modules','dist','coverage'].includes(ent.name))continue;const full=path.join(dir,ent.name);if(ent.isDirectory())await walk(full);else if(forbidden.test(ent.name))hits.push(path.relative(root,full));else if(/\.svelte$/.test(ent.name)||ent.name==='index.html'){const text=await readFile(full,'utf8');if(/lang=["']ts["']/.test(text))hits.push(`${path.relative(root,full)}: lang=ts`)}}}
+await walk(root);if(hits.length){console.error('Forbidden TypeScript artifacts found:\n'+hits.join('\n'));process.exitCode=1}else console.log('TypeScript check: 0 forbidden files; 0 TypeScript script attributes.');

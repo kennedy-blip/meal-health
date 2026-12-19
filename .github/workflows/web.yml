@@ -1,0 +1,35 @@
+name: Web build and engine checks
+on:
+  push:
+  pull_request:
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject TypeScript before setup or install
+        shell: bash
+        run: |
+          if find . -type f -print | grep -E '(^|/)([^/]+\.tsx?|[^/]+\.mts|[^/]+\.cts|tsconfig[^/]*\.json)$' | grep -vE '^\./(\.git|node_modules)/' | grep -q .; then
+            echo 'TypeScript artifacts are forbidden'; exit 1
+          fi
+          if grep -R -n -E "lang=[\"']ts[\"']" src index.html --include='*.svelte' --include='*.html'; then
+            echo 'TypeScript script attributes are forbidden'; exit 1
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: node scripts/reject-typescript.mjs
+      - run: npm ci
+      - run: npm test
+      - run: npm run golden
+      - run: npm run build
+      - run: npm run parity
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-build-and-reports
+          path: |
+            dist/
+            source-audit.json
+            parity-report.json

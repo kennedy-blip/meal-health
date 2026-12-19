@@ -1,0 +1,60 @@
+{
+  "bytes": {
+    "Svelte": 33086,
+    "pure ES2024 JavaScript": 34608,
+    "Python 3.12": 11284,
+    "Kotlin": 106,
+    "GLSL": 0,
+    "CSS": 22238
+  },
+  "totalBytes": 101322,
+  "languages": {
+    "Svelte": {
+      "bytes": 33086,
+      "actualPercent": 32.65,
+      "targetPercent": 46,
+      "deviationPoints": -13.35
+    },
+    "pure ES2024 JavaScript": {
+      "bytes": 34608,
+      "actualPercent": 34.16,
+      "targetPercent": 28,
+      "deviationPoints": 6.16
+    },
+    "Python 3.12": {
+      "bytes": 11284,
+      "actualPercent": 11.14,
+      "targetPercent": 13,
+      "deviationPoints": -1.86
+    },
+    "Kotlin": {
+      "bytes": 106,
+      "actualPercent": 0.1,
+      "targetPercent": 7,
+      "deviationPoints": -6.9
+    },
+    "GLSL": {
+      "bytes": 0,
+      "actualPercent": 0,
+      "targetPercent": 3,
+      "deviationPoints": -3
+    },
+    "CSS": {
+      "bytes": 22238,
+      "actualPercent": 21.95,
+      "targetPercent": 3,
+      "deviationPoints": 18.95
+    }
+  },
+  "typescriptFiles": 0,
+  "typescriptPercent": 0,
+  "targets": {
+    "Svelte": 46,
+    "pure ES2024 JavaScript": 28,
+    "Python 3.12": 13,
+    "Kotlin": 7,
+    "GLSL": 3,
+    "CSS": 3
+  },
+  "generatedAtUtc": "2026-12-19T05:21:52.768Z"
+}

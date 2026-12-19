@@ -1,0 +1,1768 @@
+{
+  "vectors": [
+    {
+      "line": "2 1/2 cups all-purpose flour, sifted",
+      "expected": {
+        "line": "2 1/2 cups all-purpose flour, sifted",
+        "amount": {
+          "num": "5",
+          "den": "2"
+        },
+        "unit": "cup",
+        "name": "all-purpose flour",
+        "note": "sifted",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "½ tsp salt",
+      "expected": {
+        "line": "½ tsp salt",
+        "amount": {
+          "num": "1",
+          "den": "2"
+        },
+        "unit": "tsp",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "salt to taste",
+      "expected": {
+        "line": "salt to taste",
+        "amount": null,
+        "unit": "",
+        "name": "salt to taste",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1-2 eggs",
+      "expected": {
+        "line": "1-2 eggs",
+        "amount": null,
+        "unit": "",
+        "name": "1-2 eggs",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_RANGE_UNSUPPORTED"
+      }
+    },
+    {
+      "line": "2 eggs",
+      "expected": {
+        "line": "2 eggs",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "",
+        "name": "eggs",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "0.75 kg tomatoes",
+      "expected": {
+        "line": "0.75 kg tomatoes",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "kg",
+        "name": "tomatoes",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3/4 tbsp oil",
+      "expected": {
+        "line": "3/4 tbsp oil",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1½ cups oats",
+      "expected": {
+        "line": "1½ cups oats",
+        "amount": {
+          "num": "3",
+          "den": "2"
+        },
+        "unit": "cup",
+        "name": "oats",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "⅓ cup milk",
+      "expected": {
+        "line": "⅓ cup milk",
+        "amount": {
+          "num": "1",
+          "den": "3"
+        },
+        "unit": "cup",
+        "name": "milk",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 g. yeast",
+      "expected": {
+        "line": "2 g. yeast",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "yeast",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "4 lbs potatoes",
+      "expected": {
+        "line": "4 lbs potatoes",
+        "amount": {
+          "num": "4",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "potatoes",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 fluid ounce water",
+      "expected": {
+        "line": "1 fluid ounce water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "fl oz",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 fluid ounces water",
+      "expected": {
+        "line": "1 fluid ounces water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "fl oz",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 kilogram rice",
+      "expected": {
+        "line": "1 kilogram rice",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "kg",
+        "name": "rice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 kilograms rice",
+      "expected": {
+        "line": "2 kilograms rice",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "kg",
+        "name": "rice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 tablespoons sugar",
+      "expected": {
+        "line": "2 tablespoons sugar",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "sugar",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 tablespoon sugar",
+      "expected": {
+        "line": "1 tablespoon sugar",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "sugar",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1,5 cups flour",
+      "expected": {
+        "line": "1,5 cups flour",
+        "amount": null,
+        "unit": "",
+        "name": "1,5 cups flour",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1/0 cup invalid",
+      "expected": {
+        "line": "1/0 cup invalid",
+        "amount": null,
+        "unit": "",
+        "name": "1/0 cup invalid",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1 cup",
+      "expected": {
+        "line": "1 cup",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "cup",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1 tsp. pepper",
+      "expected": {
+        "line": "1 tsp. pepper",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tsp",
+        "name": "pepper",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3 to 4 carrots",
+      "expected": {
+        "line": "3 to 4 carrots",
+        "amount": null,
+        "unit": "",
+        "name": "3 to 4 carrots",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_RANGE_UNSUPPORTED"
+      }
+    },
+    {
+      "line": "2 1/2 fl oz stock",
+      "expected": {
+        "line": "2 1/2 fl oz stock",
+        "amount": {
+          "num": "5",
+          "den": "2"
+        },
+        "unit": "fl oz",
+        "name": "stock",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 ⅛ cups water",
+      "expected": {
+        "line": "1 ⅛ cups water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "",
+        "name": "⅛ cups water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "⅔ cup rice",
+      "expected": {
+        "line": "⅔ cup rice",
+        "amount": {
+          "num": "2",
+          "den": "3"
+        },
+        "unit": "cup",
+        "name": "rice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 gram salt",
+      "expected": {
+        "line": "1 gram salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3 liters water",
+      "expected": {
+        "line": "3 liters water",
+        "amount": {
+          "num": "3",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3 liter water",
+      "expected": {
+        "line": "3 liter water",
+        "amount": {
+          "num": "3",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 ounce cheese",
+      "expected": {
+        "line": "1 ounce cheese",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "oz",
+        "name": "cheese",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 ounces cheese",
+      "expected": {
+        "line": "1 ounces cheese",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "oz",
+        "name": "cheese",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1.25 ml flavoring",
+      "expected": {
+        "line": "1.25 ml flavoring",
+        "amount": {
+          "num": "5",
+          "den": "4"
+        },
+        "unit": "ml",
+        "name": "flavoring",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1/8 cup",
+      "expected": {
+        "line": "1/8 cup",
+        "amount": {
+          "num": "1",
+          "den": "8"
+        },
+        "unit": "cup",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "3/4 tsp",
+      "expected": {
+        "line": "3/4 tsp",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "tsp",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1 kilogram flour",
+      "expected": {
+        "line": "1 kilogram flour",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "kg",
+        "name": "flour",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 each eggs",
+      "expected": {
+        "line": "2 each eggs",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "",
+        "name": "each eggs",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 milliliter water",
+      "expected": {
+        "line": "1 milliliter water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "ml",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 milliliters water",
+      "expected": {
+        "line": "1 milliliters water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "ml",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 teaspoon salt",
+      "expected": {
+        "line": "1 teaspoon salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tsp",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 teaspoons salt",
+      "expected": {
+        "line": "1 teaspoons salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tsp",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 tablespoon oil",
+      "expected": {
+        "line": "1 tablespoon oil",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 tablespoons oil",
+      "expected": {
+        "line": "1 tablespoons oil",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 pound beef",
+      "expected": {
+        "line": "1 pound beef",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "beef",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 pounds beef",
+      "expected": {
+        "line": "1 pounds beef",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "beef",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 gram. salt",
+      "expected": {
+        "line": "1 gram. salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 liter. water",
+      "expected": {
+        "line": "1 liter. water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 fl oz. broth",
+      "expected": {
+        "line": "1 fl oz. broth",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "fl oz",
+        "name": "broth",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 lb. beans",
+      "expected": {
+        "line": "1 lb. beans",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "beans",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 g. spice",
+      "expected": {
+        "line": "1 g. spice",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "spice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "½ kilograms lentils",
+      "expected": {
+        "line": "½ kilograms lentils",
+        "amount": {
+          "num": "1",
+          "den": "2"
+        },
+        "unit": "kg",
+        "name": "lentils",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "⅕ cup cream",
+      "expected": {
+        "line": "⅕ cup cream",
+        "amount": {
+          "num": "1",
+          "den": "5"
+        },
+        "unit": "cup",
+        "name": "cream",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "¼ tsp. spice",
+      "expected": {
+        "line": "¼ tsp. spice",
+        "amount": {
+          "num": "1",
+          "den": "4"
+        },
+        "unit": "tsp",
+        "name": "spice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "½ tbsp. oil",
+      "expected": {
+        "line": "½ tbsp. oil",
+        "amount": {
+          "num": "1",
+          "den": "2"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3/4 lbs. apples",
+      "expected": {
+        "line": "3/4 lbs. apples",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "lb",
+        "name": "apples",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 kilograms. potatoes",
+      "expected": {
+        "line": "2 kilograms. potatoes",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "kg",
+        "name": "potatoes",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1.5 kg oats",
+      "expected": {
+        "line": "1.5 kg oats",
+        "amount": {
+          "num": "3",
+          "den": "2"
+        },
+        "unit": "kg",
+        "name": "oats",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 1/2 tbsp honey",
+      "expected": {
+        "line": "1 1/2 tbsp honey",
+        "amount": {
+          "num": "3",
+          "den": "2"
+        },
+        "unit": "tbsp",
+        "name": "honey",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3/4",
+      "expected": {
+        "line": "3/4",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "¼",
+      "expected": {
+        "line": "¼",
+        "amount": {
+          "num": "1",
+          "den": "4"
+        },
+        "unit": "",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "⅙",
+      "expected": {
+        "line": "⅙",
+        "amount": {
+          "num": "1",
+          "den": "6"
+        },
+        "unit": "",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "⅛ cup flour",
+      "expected": {
+        "line": "⅛ cup flour",
+        "amount": {
+          "num": "1",
+          "den": "8"
+        },
+        "unit": "cup",
+        "name": "flour",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1kgs flour",
+      "expected": {
+        "line": "1kgs flour",
+        "amount": null,
+        "unit": "",
+        "name": "1kgs flour",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "2 millilitres water",
+      "expected": {
+        "line": "2 millilitres water",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "ml",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3 millilitre water",
+      "expected": {
+        "line": "3 millilitre water",
+        "amount": {
+          "num": "3",
+          "den": "1"
+        },
+        "unit": "ml",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 litre water",
+      "expected": {
+        "line": "1 litre water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 litres water",
+      "expected": {
+        "line": "2 litres water",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 fluid ounce water",
+      "expected": {
+        "line": "2 fluid ounce water",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "fl oz",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 cup salt, fine, sifted",
+      "expected": {
+        "line": "1 cup salt, fine, sifted",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "cup",
+        "name": "salt",
+        "note": "fine, sifted",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1,25 g salt",
+      "expected": {
+        "line": "1,25 g salt",
+        "amount": null,
+        "unit": "",
+        "name": "1,25 g salt",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "2 1/2 cups all-purpose flour, sifted",
+      "expected": {
+        "line": "2 1/2 cups all-purpose flour, sifted",
+        "amount": {
+          "num": "5",
+          "den": "2"
+        },
+        "unit": "cup",
+        "name": "all-purpose flour",
+        "note": "sifted",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "½ tsp salt",
+      "expected": {
+        "line": "½ tsp salt",
+        "amount": {
+          "num": "1",
+          "den": "2"
+        },
+        "unit": "tsp",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "salt to taste",
+      "expected": {
+        "line": "salt to taste",
+        "amount": null,
+        "unit": "",
+        "name": "salt to taste",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1-2 eggs",
+      "expected": {
+        "line": "1-2 eggs",
+        "amount": null,
+        "unit": "",
+        "name": "1-2 eggs",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_RANGE_UNSUPPORTED"
+      }
+    },
+    {
+      "line": "2 eggs",
+      "expected": {
+        "line": "2 eggs",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "",
+        "name": "eggs",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "0.75 kg tomatoes",
+      "expected": {
+        "line": "0.75 kg tomatoes",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "kg",
+        "name": "tomatoes",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3/4 tbsp oil",
+      "expected": {
+        "line": "3/4 tbsp oil",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1½ cups oats",
+      "expected": {
+        "line": "1½ cups oats",
+        "amount": {
+          "num": "3",
+          "den": "2"
+        },
+        "unit": "cup",
+        "name": "oats",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "⅓ cup milk",
+      "expected": {
+        "line": "⅓ cup milk",
+        "amount": {
+          "num": "1",
+          "den": "3"
+        },
+        "unit": "cup",
+        "name": "milk",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 g. yeast",
+      "expected": {
+        "line": "2 g. yeast",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "yeast",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "4 lbs potatoes",
+      "expected": {
+        "line": "4 lbs potatoes",
+        "amount": {
+          "num": "4",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "potatoes",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 fluid ounce water",
+      "expected": {
+        "line": "1 fluid ounce water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "fl oz",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 fluid ounces water",
+      "expected": {
+        "line": "1 fluid ounces water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "fl oz",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 kilogram rice",
+      "expected": {
+        "line": "1 kilogram rice",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "kg",
+        "name": "rice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 kilograms rice",
+      "expected": {
+        "line": "2 kilograms rice",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "kg",
+        "name": "rice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 tablespoons sugar",
+      "expected": {
+        "line": "2 tablespoons sugar",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "sugar",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 tablespoon sugar",
+      "expected": {
+        "line": "1 tablespoon sugar",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "sugar",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1,5 cups flour",
+      "expected": {
+        "line": "1,5 cups flour",
+        "amount": null,
+        "unit": "",
+        "name": "1,5 cups flour",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1/0 cup invalid",
+      "expected": {
+        "line": "1/0 cup invalid",
+        "amount": null,
+        "unit": "",
+        "name": "1/0 cup invalid",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1 cup",
+      "expected": {
+        "line": "1 cup",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "cup",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1 tsp. pepper",
+      "expected": {
+        "line": "1 tsp. pepper",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tsp",
+        "name": "pepper",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3 to 4 carrots",
+      "expected": {
+        "line": "3 to 4 carrots",
+        "amount": null,
+        "unit": "",
+        "name": "3 to 4 carrots",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_RANGE_UNSUPPORTED"
+      }
+    },
+    {
+      "line": "2 1/2 fl oz stock",
+      "expected": {
+        "line": "2 1/2 fl oz stock",
+        "amount": {
+          "num": "5",
+          "den": "2"
+        },
+        "unit": "fl oz",
+        "name": "stock",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 ⅛ cups water",
+      "expected": {
+        "line": "1 ⅛ cups water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "",
+        "name": "⅛ cups water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "⅔ cup rice",
+      "expected": {
+        "line": "⅔ cup rice",
+        "amount": {
+          "num": "2",
+          "den": "3"
+        },
+        "unit": "cup",
+        "name": "rice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 gram salt",
+      "expected": {
+        "line": "1 gram salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3 liters water",
+      "expected": {
+        "line": "3 liters water",
+        "amount": {
+          "num": "3",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "3 liter water",
+      "expected": {
+        "line": "3 liter water",
+        "amount": {
+          "num": "3",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 ounce cheese",
+      "expected": {
+        "line": "1 ounce cheese",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "oz",
+        "name": "cheese",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 ounces cheese",
+      "expected": {
+        "line": "1 ounces cheese",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "oz",
+        "name": "cheese",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1.25 ml flavoring",
+      "expected": {
+        "line": "1.25 ml flavoring",
+        "amount": {
+          "num": "5",
+          "den": "4"
+        },
+        "unit": "ml",
+        "name": "flavoring",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1/8 cup",
+      "expected": {
+        "line": "1/8 cup",
+        "amount": {
+          "num": "1",
+          "den": "8"
+        },
+        "unit": "cup",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "3/4 tsp",
+      "expected": {
+        "line": "3/4 tsp",
+        "amount": {
+          "num": "3",
+          "den": "4"
+        },
+        "unit": "tsp",
+        "name": "",
+        "note": "",
+        "needsReview": true,
+        "errorCode": "PARSE_INVALID"
+      }
+    },
+    {
+      "line": "1 kilogram flour",
+      "expected": {
+        "line": "1 kilogram flour",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "kg",
+        "name": "flour",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "2 each eggs",
+      "expected": {
+        "line": "2 each eggs",
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "unit": "",
+        "name": "each eggs",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 milliliter water",
+      "expected": {
+        "line": "1 milliliter water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "ml",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 milliliters water",
+      "expected": {
+        "line": "1 milliliters water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "ml",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 teaspoon salt",
+      "expected": {
+        "line": "1 teaspoon salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tsp",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 teaspoons salt",
+      "expected": {
+        "line": "1 teaspoons salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tsp",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 tablespoon oil",
+      "expected": {
+        "line": "1 tablespoon oil",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 tablespoons oil",
+      "expected": {
+        "line": "1 tablespoons oil",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 pound beef",
+      "expected": {
+        "line": "1 pound beef",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "beef",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 pounds beef",
+      "expected": {
+        "line": "1 pounds beef",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "beef",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 gram. salt",
+      "expected": {
+        "line": "1 gram. salt",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "salt",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 liter. water",
+      "expected": {
+        "line": "1 liter. water",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "l",
+        "name": "water",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 fl oz. broth",
+      "expected": {
+        "line": "1 fl oz. broth",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "fl oz",
+        "name": "broth",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 lb. beans",
+      "expected": {
+        "line": "1 lb. beans",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "lb",
+        "name": "beans",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "1 g. spice",
+      "expected": {
+        "line": "1 g. spice",
+        "amount": {
+          "num": "1",
+          "den": "1"
+        },
+        "unit": "g",
+        "name": "spice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "½ kilograms lentils",
+      "expected": {
+        "line": "½ kilograms lentils",
+        "amount": {
+          "num": "1",
+          "den": "2"
+        },
+        "unit": "kg",
+        "name": "lentils",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "⅕ cup cream",
+      "expected": {
+        "line": "⅕ cup cream",
+        "amount": {
+          "num": "1",
+          "den": "5"
+        },
+        "unit": "cup",
+        "name": "cream",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "¼ tsp. spice",
+      "expected": {
+        "line": "¼ tsp. spice",
+        "amount": {
+          "num": "1",
+          "den": "4"
+        },
+        "unit": "tsp",
+        "name": "spice",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    },
+    {
+      "line": "½ tbsp. oil",
+      "expected": {
+        "line": "½ tbsp. oil",
+        "amount": {
+          "num": "1",
+          "den": "2"
+        },
+        "unit": "tbsp",
+        "name": "oil",
+        "note": "",
+        "needsReview": false,
+        "errorCode": ""
+      }
+    }
+  ]
+}
