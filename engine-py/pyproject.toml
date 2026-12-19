@@ -1,0 +1,6 @@
+[project]
+name = "meal-hearth-engine"
+version = "1.0.0"
+description = "Exact-arithmetic Python reference engine for MEAL-HEARTH"
+requires-python = ">=3.12"
+dependencies = []

@@ -1,0 +1,4653 @@
+{
+  "vectors": [
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 2,
+      "target": 8,
+      "expected": {
+        "num": "4",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 3,
+      "target": 15,
+      "expected": {
+        "num": "5",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 22,
+      "expected": {
+        "num": "11",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 29,
+      "expected": {
+        "num": "29",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 36,
+      "expected": {
+        "num": "6",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 43,
+      "expected": {
+        "num": "43",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 50,
+      "expected": {
+        "num": "25",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "1"
+      },
+      "base": 9,
+      "target": 57,
+      "expected": {
+        "num": "57",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "1"
+      },
+      "base": 1,
+      "target": 64,
+      "expected": {
+        "num": "320",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "3"
+      },
+      "base": 2,
+      "target": 71,
+      "expected": {
+        "num": "781",
+        "den": "6"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 3,
+      "target": 78,
+      "expected": {
+        "num": "78",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "5"
+      },
+      "base": 4,
+      "target": 85,
+      "expected": {
+        "num": "221",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "3"
+      },
+      "base": 5,
+      "target": 92,
+      "expected": {
+        "num": "644",
+        "den": "15"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "7"
+      },
+      "base": 6,
+      "target": 99,
+      "expected": {
+        "num": "495",
+        "den": "14"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 7,
+      "expected": {
+        "num": "2",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 14,
+      "expected": {
+        "num": "119",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 21,
+      "expected": {
+        "num": "7",
+        "den": "6"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "3"
+      },
+      "base": 1,
+      "target": 28,
+      "expected": {
+        "num": "56",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "4"
+      },
+      "base": 2,
+      "target": 35,
+      "expected": {
+        "num": "105",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "5"
+      },
+      "base": 3,
+      "target": 42,
+      "expected": {
+        "num": "56",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "6"
+      },
+      "base": 4,
+      "target": 49,
+      "expected": {
+        "num": "245",
+        "den": "24"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "6",
+        "den": "7"
+      },
+      "base": 5,
+      "target": 56,
+      "expected": {
+        "num": "48",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "8"
+      },
+      "base": 6,
+      "target": 63,
+      "expected": {
+        "num": "147",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 70,
+      "expected": {
+        "num": "80",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "2"
+      },
+      "base": 8,
+      "target": 77,
+      "expected": {
+        "num": "693",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "10",
+        "den": "3"
+      },
+      "base": 9,
+      "target": 84,
+      "expected": {
+        "num": "280",
+        "den": "9"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "4"
+      },
+      "base": 1,
+      "target": 91,
+      "expected": {
+        "num": "1001",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "12",
+        "den": "5"
+      },
+      "base": 2,
+      "target": 98,
+      "expected": {
+        "num": "588",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "6"
+      },
+      "base": 3,
+      "target": 6,
+      "expected": {
+        "num": "13",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 13,
+      "expected": {
+        "num": "13",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "8"
+      },
+      "base": 5,
+      "target": 20,
+      "expected": {
+        "num": "15",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "16",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 27,
+      "expected": {
+        "num": "72",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "2"
+      },
+      "base": 7,
+      "target": 34,
+      "expected": {
+        "num": "289",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "3"
+      },
+      "base": 8,
+      "target": 41,
+      "expected": {
+        "num": "41",
+        "den": "24"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 48,
+      "expected": {
+        "num": "8",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "5"
+      },
+      "base": 1,
+      "target": 55,
+      "expected": {
+        "num": "33",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "3"
+      },
+      "base": 2,
+      "target": 62,
+      "expected": {
+        "num": "62",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "7"
+      },
+      "base": 3,
+      "target": 69,
+      "expected": {
+        "num": "115",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "4"
+      },
+      "base": 4,
+      "target": 76,
+      "expected": {
+        "num": "57",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 83,
+      "expected": {
+        "num": "581",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 90,
+      "expected": {
+        "num": "60",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 97,
+      "expected": {
+        "num": "291",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "2"
+      },
+      "base": 8,
+      "target": 5,
+      "expected": {
+        "num": "25",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "5"
+      },
+      "base": 9,
+      "target": 12,
+      "expected": {
+        "num": "44",
+        "den": "15"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 1,
+      "target": 19,
+      "expected": {
+        "num": "38",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "7"
+      },
+      "base": 2,
+      "target": 26,
+      "expected": {
+        "num": "169",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "4"
+      },
+      "base": 3,
+      "target": 33,
+      "expected": {
+        "num": "77",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 40,
+      "expected": {
+        "num": "150",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 47,
+      "expected": {
+        "num": "376",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "3"
+      },
+      "base": 6,
+      "target": 54,
+      "expected": {
+        "num": "51",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "4"
+      },
+      "base": 7,
+      "target": 61,
+      "expected": {
+        "num": "61",
+        "den": "28"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "5"
+      },
+      "base": 8,
+      "target": 68,
+      "expected": {
+        "num": "17",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 75,
+      "expected": {
+        "num": "25",
+        "den": "6"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "7"
+      },
+      "base": 1,
+      "target": 82,
+      "expected": {
+        "num": "328",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "8"
+      },
+      "base": 2,
+      "target": 89,
+      "expected": {
+        "num": "445",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "6",
+        "den": "1"
+      },
+      "base": 3,
+      "target": 96,
+      "expected": {
+        "num": "192",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "2"
+      },
+      "base": 4,
+      "target": 4,
+      "expected": {
+        "num": "7",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "3"
+      },
+      "base": 5,
+      "target": 11,
+      "expected": {
+        "num": "88",
+        "den": "15"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "4"
+      },
+      "base": 6,
+      "target": 18,
+      "expected": {
+        "num": "27",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 25,
+      "expected": {
+        "num": "50",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "6"
+      },
+      "base": 8,
+      "target": 32,
+      "expected": {
+        "num": "22",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "12",
+        "den": "7"
+      },
+      "base": 9,
+      "target": 39,
+      "expected": {
+        "num": "52",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "8"
+      },
+      "base": 1,
+      "target": 46,
+      "expected": {
+        "num": "299",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "14",
+        "den": "1"
+      },
+      "base": 2,
+      "target": 53,
+      "expected": {
+        "num": "371",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "2"
+      },
+      "base": 3,
+      "target": 60,
+      "expected": {
+        "num": "150",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "16",
+        "den": "3"
+      },
+      "base": 4,
+      "target": 67,
+      "expected": {
+        "num": "268",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "4"
+      },
+      "base": 5,
+      "target": 74,
+      "expected": {
+        "num": "629",
+        "den": "10"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "5"
+      },
+      "base": 6,
+      "target": 81,
+      "expected": {
+        "num": "27",
+        "den": "10"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "3"
+      },
+      "base": 7,
+      "target": 88,
+      "expected": {
+        "num": "88",
+        "den": "21"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "7"
+      },
+      "base": 8,
+      "target": 95,
+      "expected": {
+        "num": "285",
+        "den": "56"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 3,
+      "expected": {
+        "num": "1",
+        "den": "6"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "1"
+      },
+      "base": 1,
+      "target": 10,
+      "expected": {
+        "num": "50",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 2,
+      "target": 17,
+      "expected": {
+        "num": "51",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "3"
+      },
+      "base": 3,
+      "target": 24,
+      "expected": {
+        "num": "56",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 31,
+      "expected": {
+        "num": "31",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "5"
+      },
+      "base": 5,
+      "target": 38,
+      "expected": {
+        "num": "342",
+        "den": "25"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "3"
+      },
+      "base": 6,
+      "target": 45,
+      "expected": {
+        "num": "25",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "7"
+      },
+      "base": 7,
+      "target": 52,
+      "expected": {
+        "num": "572",
+        "den": "49"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "2"
+      },
+      "base": 8,
+      "target": 59,
+      "expected": {
+        "num": "177",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "1"
+      },
+      "base": 9,
+      "target": 66,
+      "expected": {
+        "num": "286",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "1"
+      },
+      "base": 1,
+      "target": 73,
+      "expected": {
+        "num": "511",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "1"
+      },
+      "base": 2,
+      "target": 80,
+      "expected": {
+        "num": "200",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "1"
+      },
+      "base": 3,
+      "target": 87,
+      "expected": {
+        "num": "116",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "5"
+      },
+      "base": 4,
+      "target": 94,
+      "expected": {
+        "num": "799",
+        "den": "10"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "6"
+      },
+      "base": 5,
+      "target": 2,
+      "expected": {
+        "num": "1",
+        "den": "15"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "7"
+      },
+      "base": 6,
+      "target": 9,
+      "expected": {
+        "num": "3",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "8"
+      },
+      "base": 7,
+      "target": 16,
+      "expected": {
+        "num": "6",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 23,
+      "expected": {
+        "num": "23",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 30,
+      "expected": {
+        "num": "25",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 1,
+      "target": 37,
+      "expected": {
+        "num": "74",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "4"
+      },
+      "base": 2,
+      "target": 44,
+      "expected": {
+        "num": "77",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "5"
+      },
+      "base": 3,
+      "target": 51,
+      "expected": {
+        "num": "136",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "2"
+      },
+      "base": 4,
+      "target": 58,
+      "expected": {
+        "num": "87",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "10",
+        "den": "7"
+      },
+      "base": 5,
+      "target": 65,
+      "expected": {
+        "num": "130",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "8"
+      },
+      "base": 6,
+      "target": 72,
+      "expected": {
+        "num": "33",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "12",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 79,
+      "expected": {
+        "num": "948",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "2"
+      },
+      "base": 8,
+      "target": 86,
+      "expected": {
+        "num": "559",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "14",
+        "den": "3"
+      },
+      "base": 9,
+      "target": 93,
+      "expected": {
+        "num": "434",
+        "den": "9"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "4"
+      },
+      "base": 1,
+      "target": 1,
+      "expected": {
+        "num": "15",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "16",
+        "den": "5"
+      },
+      "base": 2,
+      "target": 8,
+      "expected": {
+        "num": "64",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "6"
+      },
+      "base": 3,
+      "target": 15,
+      "expected": {
+        "num": "85",
+        "den": "6"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "7"
+      },
+      "base": 4,
+      "target": 22,
+      "expected": {
+        "num": "11",
+        "den": "14"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "4"
+      },
+      "base": 5,
+      "target": 29,
+      "expected": {
+        "num": "29",
+        "den": "20"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 36,
+      "expected": {
+        "num": "18",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 43,
+      "expected": {
+        "num": "86",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "3"
+      },
+      "base": 8,
+      "target": 50,
+      "expected": {
+        "num": "125",
+        "den": "12"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 57,
+      "expected": {
+        "num": "19",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "5"
+      },
+      "base": 1,
+      "target": 64,
+      "expected": {
+        "num": "448",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "3"
+      },
+      "base": 2,
+      "target": 71,
+      "expected": {
+        "num": "142",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "7"
+      },
+      "base": 3,
+      "target": 78,
+      "expected": {
+        "num": "234",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "4"
+      },
+      "base": 4,
+      "target": 85,
+      "expected": {
+        "num": "425",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 92,
+      "expected": {
+        "num": "1012",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "6",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 99,
+      "expected": {
+        "num": "99",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "3"
+      },
+      "base": 7,
+      "target": 7,
+      "expected": {
+        "num": "13",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "2"
+      },
+      "base": 8,
+      "target": 14,
+      "expected": {
+        "num": "49",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 9,
+      "target": 21,
+      "expected": {
+        "num": "7",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "3"
+      },
+      "base": 1,
+      "target": 28,
+      "expected": {
+        "num": "224",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "7"
+      },
+      "base": 2,
+      "target": 35,
+      "expected": {
+        "num": "85",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "8"
+      },
+      "base": 3,
+      "target": 42,
+      "expected": {
+        "num": "7",
+        "den": "4"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 49,
+      "expected": {
+        "num": "49",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "2"
+      },
+      "base": 5,
+      "target": 56,
+      "expected": {
+        "num": "84",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "3"
+      },
+      "base": 6,
+      "target": 63,
+      "expected": {
+        "num": "14",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "4"
+      },
+      "base": 7,
+      "target": 70,
+      "expected": {
+        "num": "25",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "6",
+        "den": "5"
+      },
+      "base": 8,
+      "target": 77,
+      "expected": {
+        "num": "231",
+        "den": "20"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "6"
+      },
+      "base": 9,
+      "target": 84,
+      "expected": {
+        "num": "98",
+        "den": "9"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "7"
+      },
+      "base": 1,
+      "target": 91,
+      "expected": {
+        "num": "104",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "8"
+      },
+      "base": 2,
+      "target": 98,
+      "expected": {
+        "num": "441",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "10",
+        "den": "1"
+      },
+      "base": 3,
+      "target": 6,
+      "expected": {
+        "num": "20",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "2"
+      },
+      "base": 4,
+      "target": 13,
+      "expected": {
+        "num": "143",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 20,
+      "expected": {
+        "num": "16",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "4"
+      },
+      "base": 6,
+      "target": 27,
+      "expected": {
+        "num": "117",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "14",
+        "den": "5"
+      },
+      "base": 7,
+      "target": 34,
+      "expected": {
+        "num": "68",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "2"
+      },
+      "base": 8,
+      "target": 41,
+      "expected": {
+        "num": "205",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "16",
+        "den": "7"
+      },
+      "base": 9,
+      "target": 48,
+      "expected": {
+        "num": "256",
+        "den": "21"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "8"
+      },
+      "base": 1,
+      "target": 55,
+      "expected": {
+        "num": "935",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 2,
+      "target": 62,
+      "expected": {
+        "num": "31",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 3,
+      "target": 69,
+      "expected": {
+        "num": "23",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 76,
+      "expected": {
+        "num": "19",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 83,
+      "expected": {
+        "num": "83",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 90,
+      "expected": {
+        "num": "15",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 97,
+      "expected": {
+        "num": "97",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 5,
+      "expected": {
+        "num": "5",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 9,
+      "target": 12,
+      "expected": {
+        "num": "4",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "1"
+      },
+      "base": 1,
+      "target": 19,
+      "expected": {
+        "num": "171",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "1"
+      },
+      "base": 2,
+      "target": 26,
+      "expected": {
+        "num": "65",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "3"
+      },
+      "base": 3,
+      "target": 33,
+      "expected": {
+        "num": "121",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 40,
+      "expected": {
+        "num": "30",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "5"
+      },
+      "base": 5,
+      "target": 47,
+      "expected": {
+        "num": "611",
+        "den": "25"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "3"
+      },
+      "base": 6,
+      "target": 54,
+      "expected": {
+        "num": "21",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "7"
+      },
+      "base": 7,
+      "target": 61,
+      "expected": {
+        "num": "915",
+        "den": "49"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 68,
+      "expected": {
+        "num": "17",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "1"
+      },
+      "base": 9,
+      "target": 75,
+      "expected": {
+        "num": "425",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "2"
+      },
+      "base": 1,
+      "target": 82,
+      "expected": {
+        "num": "41",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "3"
+      },
+      "base": 2,
+      "target": 89,
+      "expected": {
+        "num": "89",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "4"
+      },
+      "base": 3,
+      "target": 96,
+      "expected": {
+        "num": "24",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "5"
+      },
+      "base": 4,
+      "target": 4,
+      "expected": {
+        "num": "4",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "6"
+      },
+      "base": 5,
+      "target": 11,
+      "expected": {
+        "num": "11",
+        "den": "6"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "6",
+        "den": "7"
+      },
+      "base": 6,
+      "target": 18,
+      "expected": {
+        "num": "18",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "8"
+      },
+      "base": 7,
+      "target": 25,
+      "expected": {
+        "num": "25",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 32,
+      "expected": {
+        "num": "32",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 39,
+      "expected": {
+        "num": "39",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "10",
+        "den": "3"
+      },
+      "base": 1,
+      "target": 46,
+      "expected": {
+        "num": "460",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "4"
+      },
+      "base": 2,
+      "target": 53,
+      "expected": {
+        "num": "583",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "12",
+        "den": "5"
+      },
+      "base": 3,
+      "target": 60,
+      "expected": {
+        "num": "48",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "6"
+      },
+      "base": 4,
+      "target": 67,
+      "expected": {
+        "num": "871",
+        "den": "24"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 74,
+      "expected": {
+        "num": "148",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "8"
+      },
+      "base": 6,
+      "target": 81,
+      "expected": {
+        "num": "405",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "16",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 88,
+      "expected": {
+        "num": "1408",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "2"
+      },
+      "base": 8,
+      "target": 95,
+      "expected": {
+        "num": "1615",
+        "den": "16"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "3"
+      },
+      "base": 9,
+      "target": 3,
+      "expected": {
+        "num": "1",
+        "den": "9"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "2"
+      },
+      "base": 1,
+      "target": 10,
+      "expected": {
+        "num": "5",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "5"
+      },
+      "base": 2,
+      "target": 17,
+      "expected": {
+        "num": "51",
+        "den": "10"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "3"
+      },
+      "base": 3,
+      "target": 24,
+      "expected": {
+        "num": "16",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "7"
+      },
+      "base": 4,
+      "target": 31,
+      "expected": {
+        "num": "155",
+        "den": "28"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "4"
+      },
+      "base": 5,
+      "target": 38,
+      "expected": {
+        "num": "57",
+        "den": "10"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 45,
+      "expected": {
+        "num": "105",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "1"
+      },
+      "base": 7,
+      "target": 52,
+      "expected": {
+        "num": "208",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 59,
+      "expected": {
+        "num": "177",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "2"
+      },
+      "base": 9,
+      "target": 66,
+      "expected": {
+        "num": "55",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "5"
+      },
+      "base": 1,
+      "target": 73,
+      "expected": {
+        "num": "803",
+        "den": "5"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 2,
+      "target": 80,
+      "expected": {
+        "num": "80",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "7"
+      },
+      "base": 3,
+      "target": 87,
+      "expected": {
+        "num": "377",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "4"
+      },
+      "base": 4,
+      "target": 94,
+      "expected": {
+        "num": "329",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "15",
+        "den": "1"
+      },
+      "base": 5,
+      "target": 2,
+      "expected": {
+        "num": "6",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "1"
+      },
+      "base": 6,
+      "target": 9,
+      "expected": {
+        "num": "12",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "17",
+        "den": "3"
+      },
+      "base": 7,
+      "target": 16,
+      "expected": {
+        "num": "272",
+        "den": "21"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "4"
+      },
+      "base": 8,
+      "target": 23,
+      "expected": {
+        "num": "23",
+        "den": "32"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "5"
+      },
+      "base": 9,
+      "target": 30,
+      "expected": {
+        "num": "4",
+        "den": "3"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "1",
+        "den": "2"
+      },
+      "base": 1,
+      "target": 37,
+      "expected": {
+        "num": "37",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "4",
+        "den": "7"
+      },
+      "base": 2,
+      "target": 44,
+      "expected": {
+        "num": "88",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "5",
+        "den": "8"
+      },
+      "base": 3,
+      "target": 51,
+      "expected": {
+        "num": "85",
+        "den": "8"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "6",
+        "den": "1"
+      },
+      "base": 4,
+      "target": 58,
+      "expected": {
+        "num": "87",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "7",
+        "den": "2"
+      },
+      "base": 5,
+      "target": 65,
+      "expected": {
+        "num": "91",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "8",
+        "den": "3"
+      },
+      "base": 6,
+      "target": 72,
+      "expected": {
+        "num": "32",
+        "den": "1"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "9",
+        "den": "4"
+      },
+      "base": 7,
+      "target": 79,
+      "expected": {
+        "num": "711",
+        "den": "28"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 8,
+      "target": 86,
+      "expected": {
+        "num": "43",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "11",
+        "den": "6"
+      },
+      "base": 9,
+      "target": 93,
+      "expected": {
+        "num": "341",
+        "den": "18"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "12",
+        "den": "7"
+      },
+      "base": 1,
+      "target": 1,
+      "expected": {
+        "num": "12",
+        "den": "7"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "13",
+        "den": "8"
+      },
+      "base": 2,
+      "target": 8,
+      "expected": {
+        "num": "13",
+        "den": "2"
+      }
+    },
+    {
+      "op": "scale",
+      "amount": {
+        "num": "14",
+        "den": "1"
+      },
+      "base": 3,
+      "target": 15,
+      "expected": {
+        "num": "70",
+        "den": "1"
+      }
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "7",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "7"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "9",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "9"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "10",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "10"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "53",
+        "den": "5"
+      },
+      "style": "decimal",
+      "expected": "10.6"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "11",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "11"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "79",
+        "den": "7"
+      },
+      "style": "decimal",
+      "expected": "11.286"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "23",
+        "den": "2"
+      },
+      "style": "kitchen",
+      "expected": "11 1/2"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "35",
+        "den": "3"
+      },
+      "style": "decimal",
+      "expected": "11.667"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "59",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "11.8"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "131",
+        "den": "11"
+      },
+      "style": "decimal",
+      "expected": "11.909"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "144",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "144"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "157",
+        "den": "2"
+      },
+      "style": "decimal",
+      "expected": "78.5"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "170",
+        "den": "3"
+      },
+      "style": "kitchen",
+      "expected": "56 2/3"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "183",
+        "den": "4"
+      },
+      "style": "decimal",
+      "expected": "45.75"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "196",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "39.2"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "209",
+        "den": "6"
+      },
+      "style": "decimal",
+      "expected": "34.833"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "222",
+        "den": "7"
+      },
+      "style": "kitchen",
+      "expected": "31.714"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "235",
+        "den": "8"
+      },
+      "style": "decimal",
+      "expected": "29.375"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "248",
+        "den": "9"
+      },
+      "style": "kitchen",
+      "expected": "27.556"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "11",
+        "den": "10"
+      },
+      "style": "decimal",
+      "expected": "1.1"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "24",
+        "den": "11"
+      },
+      "style": "kitchen",
+      "expected": "2.182"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "37",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "37"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "25",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "25"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "21",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "21"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "19",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "19"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "89",
+        "den": "5"
+      },
+      "style": "decimal",
+      "expected": "17.8"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "17",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "17"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "115",
+        "den": "7"
+      },
+      "style": "decimal",
+      "expected": "16.429"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "16",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "16"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "47",
+        "den": "3"
+      },
+      "style": "decimal",
+      "expected": "15.667"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "77",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "15.4"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "167",
+        "den": "11"
+      },
+      "style": "decimal",
+      "expected": "15.182"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "180",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "180"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "193",
+        "den": "2"
+      },
+      "style": "decimal",
+      "expected": "96.5"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "206",
+        "den": "3"
+      },
+      "style": "kitchen",
+      "expected": "68 2/3"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "219",
+        "den": "4"
+      },
+      "style": "decimal",
+      "expected": "54.75"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "232",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "46.4"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "245",
+        "den": "6"
+      },
+      "style": "decimal",
+      "expected": "40.833"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "8",
+        "den": "7"
+      },
+      "style": "kitchen",
+      "expected": "1.143"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "21",
+        "den": "8"
+      },
+      "style": "decimal",
+      "expected": "2.625"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "34",
+        "den": "9"
+      },
+      "style": "kitchen",
+      "expected": "3.778"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "47",
+        "den": "10"
+      },
+      "style": "decimal",
+      "expected": "4.7"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "60",
+        "den": "11"
+      },
+      "style": "kitchen",
+      "expected": "5.455"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "73",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "73"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "43",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "43"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "33",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "33"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "28",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "28"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "25",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "25"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "23",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "23"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "151",
+        "den": "7"
+      },
+      "style": "decimal",
+      "expected": "21.571"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "41",
+        "den": "2"
+      },
+      "style": "kitchen",
+      "expected": "20 1/2"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "59",
+        "den": "3"
+      },
+      "style": "decimal",
+      "expected": "19.667"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "19",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "19"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "203",
+        "den": "11"
+      },
+      "style": "decimal",
+      "expected": "18.455"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "216",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "216"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "229",
+        "den": "2"
+      },
+      "style": "decimal",
+      "expected": "114.5"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "242",
+        "den": "3"
+      },
+      "style": "kitchen",
+      "expected": "80 2/3"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "5",
+        "den": "4"
+      },
+      "style": "decimal",
+      "expected": "1.25"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "18",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "3.6"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "31",
+        "den": "6"
+      },
+      "style": "decimal",
+      "expected": "5.167"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "44",
+        "den": "7"
+      },
+      "style": "kitchen",
+      "expected": "6.286"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "57",
+        "den": "8"
+      },
+      "style": "decimal",
+      "expected": "7.125"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "70",
+        "den": "9"
+      },
+      "style": "kitchen",
+      "expected": "7.778"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "83",
+        "den": "10"
+      },
+      "style": "decimal",
+      "expected": "8.3"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "96",
+        "den": "11"
+      },
+      "style": "kitchen",
+      "expected": "8.727"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "109",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "109"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "61",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "61"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "45",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "45"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "37",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "37"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "161",
+        "den": "5"
+      },
+      "style": "decimal",
+      "expected": "32.2"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "29",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "29"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "187",
+        "den": "7"
+      },
+      "style": "decimal",
+      "expected": "26.714"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "25",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "25"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "71",
+        "den": "3"
+      },
+      "style": "decimal",
+      "expected": "23.667"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "113",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "22.6"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "239",
+        "den": "11"
+      },
+      "style": "decimal",
+      "expected": "21.727"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "2"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "15",
+        "den": "2"
+      },
+      "style": "decimal",
+      "expected": "7.5"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "28",
+        "den": "3"
+      },
+      "style": "kitchen",
+      "expected": "9 1/3"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "41",
+        "den": "4"
+      },
+      "style": "decimal",
+      "expected": "10.25"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "54",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "10.8"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "67",
+        "den": "6"
+      },
+      "style": "decimal",
+      "expected": "11.167"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "80",
+        "den": "7"
+      },
+      "style": "kitchen",
+      "expected": "11.429"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "93",
+        "den": "8"
+      },
+      "style": "decimal",
+      "expected": "11.625"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "106",
+        "den": "9"
+      },
+      "style": "kitchen",
+      "expected": "11.778"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "119",
+        "den": "10"
+      },
+      "style": "decimal",
+      "expected": "11.9"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "12",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "12"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "145",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "145"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "79",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "79"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "57",
+        "den": "1"
+      },
+      "style": "decimal",
+      "expected": "57"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "46",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "46"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "197",
+        "den": "5"
+      },
+      "style": "decimal",
+      "expected": "39.4"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "35",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "35"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "223",
+        "den": "7"
+      },
+      "style": "decimal",
+      "expected": "31.857"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "59",
+        "den": "2"
+      },
+      "style": "kitchen",
+      "expected": "29 1/2"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "83",
+        "den": "3"
+      },
+      "style": "decimal",
+      "expected": "27.667"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "6",
+        "den": "5"
+      },
+      "style": "kitchen",
+      "expected": "1.2"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "25",
+        "den": "11"
+      },
+      "style": "decimal",
+      "expected": "2.273"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "38",
+        "den": "1"
+      },
+      "style": "kitchen",
+      "expected": "38"
+    },
+    {
+      "op": "display",
+      "amount": {
+        "num": "51",
+        "den": "2"
+      },
+      "style": "decimal",
+      "expected": "25.5"
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "1",
+        "den": "7"
+      },
+      "base": 2,
+      "middle": 8,
+      "expected": {
+        "num": "1",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "2",
+        "den": "7"
+      },
+      "base": 3,
+      "middle": 15,
+      "expected": {
+        "num": "2",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "3",
+        "den": "7"
+      },
+      "base": 4,
+      "middle": 22,
+      "expected": {
+        "num": "3",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "4",
+        "den": "7"
+      },
+      "base": 5,
+      "middle": 29,
+      "expected": {
+        "num": "4",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "5",
+        "den": "7"
+      },
+      "base": 6,
+      "middle": 36,
+      "expected": {
+        "num": "5",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "6",
+        "den": "7"
+      },
+      "base": 7,
+      "middle": 43,
+      "expected": {
+        "num": "6",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "base": 8,
+      "middle": 50,
+      "expected": {
+        "num": "1",
+        "den": "1"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "8",
+        "den": "7"
+      },
+      "base": 9,
+      "middle": 57,
+      "expected": {
+        "num": "8",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "9",
+        "den": "7"
+      },
+      "base": 1,
+      "middle": 64,
+      "expected": {
+        "num": "9",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "10",
+        "den": "7"
+      },
+      "base": 2,
+      "middle": 71,
+      "expected": {
+        "num": "10",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "11",
+        "den": "7"
+      },
+      "base": 3,
+      "middle": 78,
+      "expected": {
+        "num": "11",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "12",
+        "den": "7"
+      },
+      "base": 4,
+      "middle": 85,
+      "expected": {
+        "num": "12",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "13",
+        "den": "7"
+      },
+      "base": 5,
+      "middle": 92,
+      "expected": {
+        "num": "13",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "base": 6,
+      "middle": 99,
+      "expected": {
+        "num": "2",
+        "den": "1"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "15",
+        "den": "7"
+      },
+      "base": 7,
+      "middle": 7,
+      "expected": {
+        "num": "15",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "16",
+        "den": "7"
+      },
+      "base": 8,
+      "middle": 14,
+      "expected": {
+        "num": "16",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "17",
+        "den": "7"
+      },
+      "base": 9,
+      "middle": 21,
+      "expected": {
+        "num": "17",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "18",
+        "den": "7"
+      },
+      "base": 1,
+      "middle": 28,
+      "expected": {
+        "num": "18",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "19",
+        "den": "7"
+      },
+      "base": 2,
+      "middle": 35,
+      "expected": {
+        "num": "19",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "20",
+        "den": "7"
+      },
+      "base": 3,
+      "middle": 42,
+      "expected": {
+        "num": "20",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "base": 4,
+      "middle": 49,
+      "expected": {
+        "num": "3",
+        "den": "1"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "22",
+        "den": "7"
+      },
+      "base": 5,
+      "middle": 56,
+      "expected": {
+        "num": "22",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "23",
+        "den": "7"
+      },
+      "base": 6,
+      "middle": 63,
+      "expected": {
+        "num": "23",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "24",
+        "den": "7"
+      },
+      "base": 7,
+      "middle": 70,
+      "expected": {
+        "num": "24",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "25",
+        "den": "7"
+      },
+      "base": 8,
+      "middle": 77,
+      "expected": {
+        "num": "25",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "26",
+        "den": "7"
+      },
+      "base": 9,
+      "middle": 84,
+      "expected": {
+        "num": "26",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "27",
+        "den": "7"
+      },
+      "base": 1,
+      "middle": 91,
+      "expected": {
+        "num": "27",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "4",
+        "den": "1"
+      },
+      "base": 2,
+      "middle": 98,
+      "expected": {
+        "num": "4",
+        "den": "1"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "29",
+        "den": "7"
+      },
+      "base": 3,
+      "middle": 6,
+      "expected": {
+        "num": "29",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "30",
+        "den": "7"
+      },
+      "base": 4,
+      "middle": 13,
+      "expected": {
+        "num": "30",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "31",
+        "den": "7"
+      },
+      "base": 5,
+      "middle": 20,
+      "expected": {
+        "num": "31",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "32",
+        "den": "7"
+      },
+      "base": 6,
+      "middle": 27,
+      "expected": {
+        "num": "32",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "33",
+        "den": "7"
+      },
+      "base": 7,
+      "middle": 34,
+      "expected": {
+        "num": "33",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "34",
+        "den": "7"
+      },
+      "base": 8,
+      "middle": 41,
+      "expected": {
+        "num": "34",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "5",
+        "den": "1"
+      },
+      "base": 9,
+      "middle": 48,
+      "expected": {
+        "num": "5",
+        "den": "1"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "36",
+        "den": "7"
+      },
+      "base": 1,
+      "middle": 55,
+      "expected": {
+        "num": "36",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "37",
+        "den": "7"
+      },
+      "base": 2,
+      "middle": 62,
+      "expected": {
+        "num": "37",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "38",
+        "den": "7"
+      },
+      "base": 3,
+      "middle": 69,
+      "expected": {
+        "num": "38",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "39",
+        "den": "7"
+      },
+      "base": 4,
+      "middle": 76,
+      "expected": {
+        "num": "39",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "40",
+        "den": "7"
+      },
+      "base": 5,
+      "middle": 83,
+      "expected": {
+        "num": "40",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "41",
+        "den": "7"
+      },
+      "base": 6,
+      "middle": 90,
+      "expected": {
+        "num": "41",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "6",
+        "den": "1"
+      },
+      "base": 7,
+      "middle": 97,
+      "expected": {
+        "num": "6",
+        "den": "1"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "43",
+        "den": "7"
+      },
+      "base": 8,
+      "middle": 5,
+      "expected": {
+        "num": "43",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "44",
+        "den": "7"
+      },
+      "base": 9,
+      "middle": 12,
+      "expected": {
+        "num": "44",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "45",
+        "den": "7"
+      },
+      "base": 1,
+      "middle": 19,
+      "expected": {
+        "num": "45",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "46",
+        "den": "7"
+      },
+      "base": 2,
+      "middle": 26,
+      "expected": {
+        "num": "46",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "47",
+        "den": "7"
+      },
+      "base": 3,
+      "middle": 33,
+      "expected": {
+        "num": "47",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "48",
+        "den": "7"
+      },
+      "base": 4,
+      "middle": 40,
+      "expected": {
+        "num": "48",
+        "den": "7"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "7",
+        "den": "1"
+      },
+      "base": 5,
+      "middle": 47,
+      "expected": {
+        "num": "7",
+        "den": "1"
+      }
+    },
+    {
+      "op": "roundTrip",
+      "amount": {
+        "num": "50",
+        "den": "7"
+      },
+      "base": 6,
+      "middle": 54,
+      "expected": {
+        "num": "50",
+        "den": "7"
+      }
+    },
+    {
+      "op": "overflow",
+      "amount": {
+        "num": "9007199254740991",
+        "den": "1"
+      },
+      "factor": {
+        "num": "2",
+        "den": "1"
+      },
+      "expected": {
+        "errorCode": "ENGINE_OVERFLOW"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "2",
+        "den": "3"
+      },
+      "unit": "g",
+      "expected": {
+        "amount": {
+          "num": "2",
+          "den": "3"
+        },
+        "dimension": "mass",
+        "unit": "g"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "1",
+        "den": "1"
+      },
+      "unit": "kg",
+      "expected": {
+        "amount": {
+          "num": "1000",
+          "den": "1"
+        },
+        "dimension": "mass",
+        "unit": "kg"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "4",
+        "den": "3"
+      },
+      "unit": "oz",
+      "expected": {
+        "amount": {
+          "num": "189",
+          "den": "5"
+        },
+        "dimension": "mass",
+        "unit": "oz"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "5",
+        "den": "3"
+      },
+      "unit": "lb",
+      "expected": {
+        "amount": {
+          "num": "756",
+          "den": "1"
+        },
+        "dimension": "mass",
+        "unit": "lb"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "2",
+        "den": "1"
+      },
+      "unit": "ml",
+      "expected": {
+        "amount": {
+          "num": "2",
+          "den": "1"
+        },
+        "dimension": "volume",
+        "unit": "ml"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "7",
+        "den": "3"
+      },
+      "unit": "l",
+      "expected": {
+        "amount": {
+          "num": "7000",
+          "den": "3"
+        },
+        "dimension": "volume",
+        "unit": "l"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "8",
+        "den": "3"
+      },
+      "unit": "tsp",
+      "expected": {
+        "amount": {
+          "num": "40",
+          "den": "3"
+        },
+        "dimension": "volume",
+        "unit": "tsp"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "3",
+        "den": "1"
+      },
+      "unit": "tbsp",
+      "expected": {
+        "amount": {
+          "num": "45",
+          "den": "1"
+        },
+        "dimension": "volume",
+        "unit": "tbsp"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "10",
+        "den": "3"
+      },
+      "unit": "cup",
+      "expected": {
+        "amount": {
+          "num": "800",
+          "den": "1"
+        },
+        "dimension": "volume",
+        "unit": "cup"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "11",
+        "den": "3"
+      },
+      "unit": "fl oz",
+      "expected": {
+        "amount": {
+          "num": "110",
+          "den": "1"
+        },
+        "dimension": "volume",
+        "unit": "fl oz"
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "4",
+        "den": "1"
+      },
+      "unit": "",
+      "expected": {
+        "amount": {
+          "num": "4",
+          "den": "1"
+        },
+        "dimension": "count",
+        "unit": ""
+      }
+    },
+    {
+      "op": "unit",
+      "amount": {
+        "num": "13",
+        "den": "3"
+      },
+      "unit": "handful",
+      "expected": {
+        "amount": {
+          "num": "13",
+          "den": "3"
+        },
+        "dimension": "raw:handful",
+        "unit": "handful"
+      }
+    },
+    {
+      "op": "shopping",
+      "needs": [
+        {
+          "name": "rice",
+          "amount": {
+            "num": "500",
+            "den": "1"
+          },
+          "dimension": "mass",
+          "unit": "g"
+        },
+        {
+          "name": "rice",
+          "amount": {
+            "num": "250",
+            "den": "1"
+          },
+          "dimension": "mass",
+          "unit": "g"
+        }
+      ],
+      "pantry": [
+        {
+          "name": "rice",
+          "amount": {
+            "num": "200",
+            "den": "1"
+          },
+          "dimension": "mass"
+        }
+      ],
+      "expected": {
+        "active": [
+          {
+            "name": "rice",
+            "amount": {
+              "num": "550",
+              "den": "1"
+            },
+            "dimension": "mass",
+            "unit": "g",
+            "needsReview": false,
+            "displayAmount": {
+              "num": "550",
+              "den": "1"
+            },
+            "unitDisplay": "g"
+          }
+        ],
+        "covered": []
+      }
+    },
+    {
+      "op": "shopping",
+      "needs": [
+        {
+          "name": "flour",
+          "amount": {
+            "num": "240",
+            "den": "1"
+          },
+          "dimension": "volume",
+          "unit": "cup"
+        },
+        {
+          "name": "flour",
+          "amount": {
+            "num": "120",
+            "den": "1"
+          },
+          "dimension": "volume",
+          "unit": "cup"
+        }
+      ],
+      "pantry": [],
+      "expected": {
+        "active": [
+          {
+            "name": "flour",
+            "amount": {
+              "num": "360",
+              "den": "1"
+            },
+            "dimension": "volume",
+            "unit": "cup",
+            "needsReview": false,
+            "displayAmount": {
+              "num": "360",
+              "den": "1"
+            },
+            "unitDisplay": "ml"
+          }
+        ],
+        "covered": []
+      }
+    },
+    {
+      "op": "shopping",
+      "needs": [
+        {
+          "name": "eggs",
+          "amount": {
+            "num": "2",
+            "den": "1"
+          },
+          "dimension": "count",
+          "unit": ""
+        },
+        {
+          "name": "milk",
+          "amount": {
+            "num": "240",
+            "den": "1"
+          },
+          "dimension": "volume",
+          "unit": "cup"
+        }
+      ],
+      "pantry": [],
+      "expected": {
+        "active": [
+          {
+            "name": "eggs",
+            "amount": {
+              "num": "2",
+              "den": "1"
+            },
+            "dimension": "count",
+            "unit": "",
+            "needsReview": false,
+            "displayAmount": {
+              "num": "2",
+              "den": "1"
+            },
+            "unitDisplay": ""
+          },
+          {
+            "name": "milk",
+            "amount": {
+              "num": "240",
+              "den": "1"
+            },
+            "dimension": "volume",
+            "unit": "cup",
+            "needsReview": false,
+            "displayAmount": {
+              "num": "240",
+              "den": "1"
+            },
+            "unitDisplay": "ml"
+          }
+        ],
+        "covered": []
+      }
+    },
+    {
+      "op": "shopping",
+      "needs": [
+        {
+          "name": "rice",
+          "amount": {
+            "num": "500",
+            "den": "1"
+          },
+          "dimension": "mass",
+          "unit": "g"
+        }
+      ],
+      "pantry": [
+        {
+          "name": "rice",
+          "amount": {
+            "num": "600",
+            "den": "1"
+          },
+          "dimension": "mass"
+        }
+      ],
+      "expected": {
+        "active": [],
+        "covered": [
+          {
+            "name": "rice",
+            "amount": {
+              "num": "500",
+              "den": "1"
+            },
+            "dimension": "mass",
+            "unit": "g",
+            "needsReview": false
+          }
+        ]
+      }
+    },
+    {
+      "op": "shopping",
+      "needs": [
+        {
+          "name": "flour",
+          "amount": null,
+          "dimension": "raw",
+          "unit": "",
+          "needsReview": true
+        },
+        {
+          "name": "flour",
+          "amount": {
+            "num": "1",
+            "den": "1"
+          },
+          "dimension": "raw:bag",
+          "unit": "bag"
+        }
+      ],
+      "pantry": [],
+      "expected": {
+        "active": [
+          {
+            "name": "flour",
+            "amount": {
+              "num": "1",
+              "den": "1"
+            },
+            "dimension": "raw:bag",
+            "unit": "bag",
+            "needsReview": false,
+            "displayAmount": {
+              "num": "1",
+              "den": "1"
+            },
+            "unitDisplay": "bag"
+          },
+          {
+            "name": "flour",
+            "amount": null,
+            "dimension": "raw",
+            "unit": "",
+            "needsReview": true,
+            "unitDisplay": "",
+            "displayAmount": null
+          }
+        ],
+        "covered": []
+      }
+    },
+    {
+      "op": "shopping",
+      "needs": [
+        {
+          "name": "brown rice",
+          "amount": {
+            "num": "10",
+            "den": "1"
+          },
+          "dimension": "mass",
+          "unit": "g"
+        }
+      ],
+      "pantry": [
+        {
+          "name": "rice",
+          "amount": {
+            "num": "4",
+            "den": "1"
+          },
+          "dimension": "mass"
+        }
+      ],
+      "aliases": {
+        "brown rice": "rice"
+      },
+      "expected": {
+        "active": [
+          {
+            "name": "rice",
+            "amount": {
+              "num": "6",
+              "den": "1"
+            },
+            "dimension": "mass",
+            "unit": "g",
+            "needsReview": false,
+            "displayAmount": {
+              "num": "6",
+              "den": "1"
+            },
+            "unitDisplay": "g"
+          }
+        ],
+        "covered": []
+      }
+    }
+  ]
+}
