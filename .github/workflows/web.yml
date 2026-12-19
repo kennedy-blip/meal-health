@@ -10,7 +10,7 @@ jobs:
       - name: Reject TypeScript before setup or install
         shell: bash
         run: |
-          if find . -path ./.git -prune -o -path ./node_modules -prune -o \( -name '*.ts' -o -name '*.tsx' -o -name '*.mts' -o -name '*.cts' -o -name '*.d.ts' -o -name 'tsconfig*.json' \) -print | grep -q .; then
+          if find . -type f -print | grep -E '(^|/)([^/]+\.tsx?|[^/]+\.mts|[^/]+\.cts|tsconfig[^/]*\.json)$' | grep -vE '^\./(\.git|node_modules)/' | grep -q .; then
             echo 'TypeScript artifacts are forbidden'; exit 1
           fi
           if grep -R -n -E "lang=[\"']ts[\"']" src index.html --include='*.svelte' --include='*.html'; then

@@ -1,4 +1,4 @@
-name: Python engine tests
+name: Python reference engine tests (relay not shipped)
 on:
   push:
   pull_request:
