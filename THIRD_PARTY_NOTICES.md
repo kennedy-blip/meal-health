@@ -19,3 +19,7 @@ Dependency versions below are the versions resolved in `package-lock.json` at th
 | AndroidX CoordinatorLayout | 1.2.0 | Apache-2.0 | https://developer.android.com/jetpack/androidx |
 
 The Python reference engine uses only Python's standard library and has no third-party runtime dependency. The repository does not currently vendor a QR generator or include QR output.
+
+## Runtime-loaded client
+
+Home Beacon client `2.2.0` is loaded from `https://home-beacon.vercel.app/home-beacon.js` using the project ID and Supabase URL/publishable key configured by the project owner. It is not vendored or pinned by an integrity hash in this repository. Its license, contents, and runtime network behavior have not been independently audited here; the script executes with the privileges available to the page.
